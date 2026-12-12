@@ -1,5 +1,4 @@
 {
-	"$schema": "../../manifest-schema.json",
 	"id": "Jojje.KiraYoshikage",
 	"name": "The Kira Yoshikage Wardrobe",
 	"description": "Three different colorways of Kira Yoshikage's outfits.",
@@ -27,17 +26,20 @@
 					"description": "Install the suit to your game as an addon without replacing existing suits. This will only work if you're playing with Peacock, or offline.",
 					"image": "blobs/killerqueen/addon/images/unlockables_override/47_Outfits_killer_queen.jpg",
 					"data": {
-						"contentFolders": ["replace/killerqueen/addon", "base/killerqueen"],
+						"contentFolders": [
+							"replace/killerqueen/addon",
+							"base/killerqueen"
+						],
 						"blobFolders": ["blobs/killerqueen/addon"],
 						"localisation": {
 							"UI_TOKEN_OUTFIT_HERO_KILLER_QUEEN_NAME": {
 								"english": "Killer Queen",
-								"french": "Killer Queen",
-								"italian": "Killer Queen",
-								"german": "Killer Queen",
-								"spanish": "Killer Queen",
-								"russian": "Killer Queen",
-								"japanese": "Killer Queen"
+								"french": null,
+								"italian": null,
+								"german": null,
+								"spanish": null,
+								"russian": null,
+								"japanese": null
 							},
 							"UI_TOKEN_OUTFIT_HERO_KILLER_QUEEN_DESC": {
 								"english": "With a lovely lavender Valentino suit and cyan striped shirt, this outfit is perfect for the salaryman who just wants to live a peaceful life. Note: No local artisanal sandwich, or severed hands included.",
@@ -58,235 +60,278 @@
 				{
 					"id": "kq-bangkok",
 					"name": "Casual Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/killerqueen/bangkok", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/bangkok"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-bangkok\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/bangkok",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/bangkok"]
 					}
 				},
 				{
 					"id": "kq-sapienza",
 					"name": "Italian Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/killerqueen/sapienza", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/sapienza"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-sapienza\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/sapienza",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/sapienza"]
 					}
 				},
 				{
 					"id": "kq-miami",
 					"name": "Florida Fit with Gloves",
-					"data": {
-						"contentFolders": ["replace/killerqueen/miami", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/miami"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-miami\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/miami",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/miami"]
 					}
 				},
 				{
 					"id": "kq-sanfortuna",
 					"name": "Casual Tourist with Gloves",
-					"data": {
-						"contentFolders": ["replace/killerqueen/sanfortuna", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/sanfortuna"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-sanfortuna\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/sanfortuna",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/sanfortuna"]
 					}
 				},
 				{
 					"id": "kq-summersuave",
 					"name": "Summer Suave Suit",
-					"data": {
-						"contentFolders": ["replace/killerqueen/summersuave", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/summersuave"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-summersuave\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/summersuave",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/summersuave"]
 					}
 				},
 				{
 					"id": "kq-summersightseeing",
 					"name": "Summer Sightseeing Suit",
-					"data": {
-						"contentFolders": ["replace/killerqueen/summersightseeing", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/summersightseeing"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-summersightseeing\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/summersightseeing",
+							"base/killerqueen"
+						],
+						"blobFolders": [
+							"blobs/killerqueen/summersightseeing"
 						]
 					}
 				},
 				{
 					"id": "kq-casualundercover",
 					"name": "Casual Undercover",
-					"data": {
-						"contentFolders": ["replace/killerqueen/casualundercover", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/casualundercover"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-casualundercover\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/casualundercover",
+							"base/killerqueen"
+						],
+						"blobFolders": [
+							"blobs/killerqueen/casualundercover"
 						]
 					}
 				},
 				{
 					"id": "kq-midnightblack",
 					"name": "Midnight Black Suit",
-					"data": {
-						"contentFolders": ["replace/killerqueen/midnightblack", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/midnightblack"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-midnightblack\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/midnightblack",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/midnightblack"]
 					}
 				},
 				{
 					"id": "kq-marrakesh",
 					"name": "Summer Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/killerqueen/marrakesh", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/marrakesh"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-marrakesh\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/marrakesh",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/marrakesh"]
 					}
 				},
 				{
 					"id": "kq-tropicalsuit",
 					"name": "Tropical Suit",
-					"data": {
-						"contentFolders": ["replace/killerqueen/tropicalsuit", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/tropicalsuit"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-tropicalsuit\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/tropicalsuit",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/tropicalsuit"]
 					}
 				},
 				{
 					"id": "kq-smartcasual",
 					"name": "Smart Casual Suit",
-					"data": {
-						"contentFolders": ["replace/killerqueen/smartcasual", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/smartcasual"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-smartcasual\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/smartcasual",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/smartcasual"]
 					}
 				},
 				{
 					"id": "kq-raver",
 					"name": "The Raver",
-					"data": {
-						"contentFolders": ["replace/killerqueen/raver", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/raver"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-raver\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/raver",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/raver"]
 					}
 				},
 				{
 					"id": "kq-luckyducky",
 					"name": "Lucky Ducky",
-					"data": {
-						"contentFolders": ["replace/killerqueen/luckyducky", "base/killerqueen"],
-						"blobFolders": ["blobs/killerqueen/luckyducky"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-luckyducky\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/killerqueen/luckyducky",
+							"base/killerqueen"
+						],
+						"blobFolders": ["blobs/killerqueen/luckyducky"]
 					}
 				}
 			]
@@ -308,17 +353,20 @@
 					"description": "Install the suit to your game as an addon without replacing existing suits. This will only work if you're playing with Peacock, or offline.",
 					"image": "blobs/sheerheartattack/addon/images/unlockables_override/47_Outfits_sheer_heart_attack.jpg",
 					"data": {
-						"contentFolders": ["replace/sheerheartattack/addon", "base/sheerheartattack"],
+						"contentFolders": [
+							"replace/sheerheartattack/addon",
+							"base/sheerheartattack"
+						],
 						"blobFolders": ["blobs/sheerheartattack/addon"],
 						"localisation": {
 							"UI_TOKEN_OUTFIT_HERO_SHEER_HEART_ATTACK_NAME": {
 								"english": "Sheer Heart Attack",
-								"french": "Sheer Heart Attack",
-								"italian": "Sheer Heart Attack",
-								"german": "Sheer Heart Attack",
-								"spanish": "Sheer Heart Attack",
-								"russian": "Sheer Heart Attack",
-								"japanese": "Sheer Heart Attack"
+								"french": null,
+								"italian": null,
+								"german": null,
+								"spanish": null,
+								"russian": null,
+								"japanese": null
 							},
 							"UI_TOKEN_OUTFIT_HERO_SHEER_HEART_ATTACK_DESC": {
 								"english": "A crisp white suit with a wine striped shirt. What could be better? Top it off with an iconic tie and you're set to take on a crazy, noisy, bizarre town.",
@@ -339,234 +387,289 @@
 				{
 					"id": "sha-bangkok",
 					"name": "Casual Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/bangkok", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/bangkok"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-bangkok\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/bangkok",
+							"base/sheerheartattack"
+						],
+						"blobFolders": ["blobs/sheerheartattack/bangkok"]
 					}
 				},
 				{
 					"id": "sha-sapienza",
 					"name": "Italian Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/sapienza", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/sapienza"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-sapienza\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/sapienza",
+							"base/sheerheartattack"
+						],
+						"blobFolders": ["blobs/sheerheartattack/sapienza"]
 					}
 				},
 				{
 					"id": "sha-miami",
 					"name": "Florida Fit with Gloves",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/miami", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/miami"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-miami\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/miami",
+							"base/sheerheartattack"
+						],
+						"blobFolders": ["blobs/sheerheartattack/miami"]
 					}
 				},
 				{
 					"id": "sha-sanfortuna",
 					"name": "Casual Tourist with Gloves",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/sanfortuna", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/sanfortuna"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-sanfortuna\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/sanfortuna",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/sanfortuna"
 						]
 					}
 				},
 				{
 					"id": "sha-summersuave",
 					"name": "Summer Suave Suit",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/summersuave", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/summersuave"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-summersuave\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/summersuave",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/summersuave"
 						]
 					}
 				},
 				{
 					"id": "sha-summersightseeing",
 					"name": "Summer Sightseeing Suit",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/summersightseeing", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/summersightseeing"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-summersightseeing\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/summersightseeing",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/summersightseeing"
 						]
 					}
 				},
 				{
 					"id": "sha-casualundercover",
 					"name": "Casual Undercover",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/casualundercover", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/casualundercover"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-casualundercover\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/casualundercover",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/casualundercover"
 						]
 					}
 				},
 				{
 					"id": "sha-midnightblack",
 					"name": "Midnight Black Suit",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/midnightblack", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/midnightblack"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-midnightblack\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/midnightblack",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/midnightblack"
 						]
 					}
 				},
 				{
 					"id": "sha-marrakesh",
 					"name": "Summer Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/marrakesh", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/marrakesh"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-marrakesh\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/marrakesh",
+							"base/sheerheartattack"
+						],
+						"blobFolders": ["blobs/sheerheartattack/marrakesh"]
 					}
 				},
 				{
 					"id": "sha-tropicalsuit",
 					"name": "Tropical Suit",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/tropicalsuit", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/tropicalsuit"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-tropicalsuit\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/tropicalsuit",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/tropicalsuit"
 						]
 					}
 				},
 				{
 					"id": "sha-smartcasual",
 					"name": "Smart Casual Suit",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/smartcasual", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/smartcasual"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-smartcasual\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/smartcasual",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/smartcasual"
 						]
 					}
 				},
 				{
 					"id": "sha-raver",
 					"name": "The Raver",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/raver", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/raver"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-raver\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/raver",
+							"base/sheerheartattack"
+						],
+						"blobFolders": ["blobs/sheerheartattack/raver"]
 					}
 				},
 				{
 					"id": "sha-luckyducky",
 					"name": "Lucky Ducky",
-					"data": {
-						"contentFolders": ["replace/sheerheartattack/luckyducky", "base/sheerheartattack"],
-						"blobFolders": ["blobs/sheerheartattack/luckyducky"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-luckyducky\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") != Some(\"btd-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/sheerheartattack/luckyducky",
+							"base/sheerheartattack"
+						],
+						"blobFolders": [
+							"blobs/sheerheartattack/luckyducky"
 						]
 					}
 				}
@@ -589,17 +692,20 @@
 					"description": "Install the suit to your game as an addon without replacing existing suits. This will only work if you're playing with Peacock, or offline.",
 					"image": "blobs/bitesthedust/addon/images/unlockables_override/47_Outfits_bites_the_dust.jpg",
 					"data": {
-						"contentFolders": ["replace/bitesthedust/addon", "base/bitesthedust"],
+						"contentFolders": [
+							"replace/bitesthedust/addon",
+							"base/bitesthedust"
+						],
 						"blobFolders": ["blobs/bitesthedust/addon"],
 						"localisation": {
 							"UI_TOKEN_OUTFIT_HERO_BITES_THE_DUST_NAME": {
 								"english": "Bites The Dust",
-								"french": "Bites The Dust",
-								"italian": "Bites The Dust",
-								"german": "Bites The Dust",
-								"spanish": "Bites The Dust",
-								"russian": "Bites The Dust",
-								"japanese": "Bites The Dust"
+								"french": null,
+								"italian": null,
+								"german": null,
+								"spanish": null,
+								"russian": null,
+								"japanese": null
 							},
 							"UI_TOKEN_OUTFIT_HERO_BITES_THE_DUST_DESC": {
 								"english": "Show them all your overconfidence with a white suit, blue striped shirt and a green patterned tie. No bizarre adventures can knock you off your game.",
@@ -620,235 +726,278 @@
 				{
 					"id": "btd-bangkok",
 					"name": "Casual Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/bangkok", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/bangkok"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-bangkok\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/bangkok",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/bangkok"]
 					}
 				},
 				{
 					"id": "btd-sapienza",
 					"name": "Italian Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/sapienza", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/sapienza"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-sapienza\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/sapienza",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/sapienza"]
 					}
 				},
 				{
 					"id": "btd-miami",
 					"name": "Florida Fit with Gloves",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/miami", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/miami"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-miami\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/miami",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/miami"]
 					}
 				},
 				{
 					"id": "btd-sanfortuna",
 					"name": "Casual Tourist with Gloves",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/sanfortuna", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/sanfortuna"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-sanfortuna\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/sanfortuna",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/sanfortuna"]
 					}
 				},
 				{
 					"id": "btd-summersuave",
 					"name": "Summer Suave Suit",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/summersuave", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/summersuave"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-summersuave\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/summersuave",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/summersuave"]
 					}
 				},
 				{
 					"id": "btd-summersightseeing",
 					"name": "Summer Sightseeing Suit",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/summersightseeing", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/summersightseeing"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-summersightseeing\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/summersightseeing",
+							"base/bitesthedust"
+						],
+						"blobFolders": [
+							"blobs/bitesthedust/summersightseeing"
 						]
 					}
 				},
 				{
 					"id": "btd-casualundercover",
 					"name": "Casual Undercover",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/casualundercover", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/casualundercover"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-casualundercover\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
+						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/casualundercover",
+							"base/bitesthedust"
+						],
+						"blobFolders": [
+							"blobs/bitesthedust/casualundercover"
 						]
 					}
 				},
 				{
 					"id": "btd-midnightblack",
 					"name": "Midnight Black Suit",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/midnightblack", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/midnightblack"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-midnightblack\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/midnightblack",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/midnightblack"]
 					}
 				},
 				{
 					"id": "btd-marrakesh",
 					"name": "Summer Suit with Gloves",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/marrakesh", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/marrakesh"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-marrakesh\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/marrakesh",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/marrakesh"]
 					}
 				},
 				{
 					"id": "btd-tropicalsuit",
 					"name": "Tropical Suit",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/tropicalsuit", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/tropicalsuit"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-tropicalsuit\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/tropicalsuit",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/tropicalsuit"]
 					}
 				},
 				{
 					"id": "btd-smartcasual",
 					"name": "Smart Casual Suit",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/smartcasual", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/smartcasual"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-smartcasual\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/smartcasual",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/smartcasual"]
 					}
 				},
 				{
 					"id": "btd-raver",
 					"name": "The Raver",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/raver", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/raver"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-raver\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/raver",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/raver"]
 					}
 				},
 				{
 					"id": "btd-luckyducky",
 					"name": "Lucky Ducky",
-					"data": {
-						"contentFolders": ["replace/bitesthedust/luckyducky", "base/bitesthedust"],
-						"blobFolders": ["blobs/bitesthedust/luckyducky"]
-					},
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") != Some(\"kq-luckyducky\") && mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") != Some(\"sha-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
 							}
 						]
+					},
+					"data": {
+						"contentFolders": [
+							"replace/bitesthedust/luckyducky",
+							"base/bitesthedust"
+						],
+						"blobFolders": ["blobs/bitesthedust/luckyducky"]
 					}
 				}
 			]
