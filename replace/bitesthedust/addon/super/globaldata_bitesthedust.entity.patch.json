@@ -11,13 +11,34 @@
 					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
 					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
 					"properties": {
-						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
-						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_LEATHER" },
-						"m_sId": { "type": "ZGuid", "value": "e14fef7a-51d9-41e9-a05f-dd26684949b9" },
-						"m_bCanCallForHelp": { "type": "bool", "value": true },
-						"m_sCommonName": { "type": "ZString", "value": "CHAR_Global_Hero_Bites_The_Dust_M" },
-						"m_sTitle": { "type": "ZString", "value": "Bites The Dust" },
-						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47STARTCLASSY" },
+						"m_eActorType": {
+							"type": "EActorType",
+							"value": "eAT_Hitman"
+						},
+						"m_eSoundFootwearType": {
+							"type": "EHM5SoundFootwearType",
+							"value": "EFWT_LEATHER"
+						},
+						"m_sId": {
+							"type": "ZGuid",
+							"value": "e14fef7a-51d9-41e9-a05f-dd26684949b9"
+						},
+						"m_bCanCallForHelp": {
+							"type": "bool",
+							"value": true
+						},
+						"m_sCommonName": {
+							"type": "ZString",
+							"value": "CHAR_Global_Hero_Bites_The_Dust_M"
+						},
+						"m_sTitle": {
+							"type": "ZString",
+							"value": "Bites The Dust"
+						},
+						"m_eOutfitAICategory": {
+							"type": "EOutfitAICategory",
+							"value": "OAC_47STARTCLASSY"
+						},
 						"m_rNameTextResource": {
 							"type": "ZRuntimeResourceID",
 							"value": {
@@ -32,8 +53,14 @@
 								"type": "normal"
 							}
 						},
-						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
-						"m_bIsHitmanSuit": { "type": "bool", "value": true },
+						"m_bHeroDisguiseAvailable": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bIsHitmanSuit": {
+							"type": "bool",
+							"value": true
+						},
 						"m_aCharSets": {
 							"type": "TArray<SEntityTemplateReference>",
 							"value": ["cafed4fca5f0b271"],
@@ -63,7 +90,10 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe59424d448698"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe59424d448698"]
+						}
 					}
 				}
 			]
@@ -76,7 +106,12 @@
 					"name": "KeywordEntity_FOLEY_SUIT47",
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
-					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "cafe59424d448698" } }
+					"properties": {
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe59424d448698"
+						}
+					}
 				}
 			]
 		},
@@ -89,7 +124,10 @@
 					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_black_suit.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_black_suit.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe59424d448698"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe59424d448698"]
+						}
 					}
 				}
 			]
@@ -102,7 +140,12 @@
 					"name": "Keyword_FOLEY_VR_OUTFIT_LEATHERGLOVES",
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_vr_outfit_leathergloves.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_vr_outfit_leathergloves.entitytemplate].pc_entityblueprint",
-					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "cafe59424d448698" } }
+					"properties": {
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe59424d448698"
+						}
+					}
 				}
 			]
 		},
@@ -115,7 +158,10 @@
 					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["cafe59424d448698"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe59424d448698"]
+						}
 					}
 				}
 			]

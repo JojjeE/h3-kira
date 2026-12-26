@@ -3,11 +3,15 @@
 	"name": "The Kira Yoshikage Wardrobe",
 	"description": "Three different colorways of Kira Yoshikage's outfits.",
 	"authors": ["Jojje"],
-	"version": "1.0.0",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-kira",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["base/all"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["base/all"]
+	},
 	"options": [
 		{
 			"id": "kq",
