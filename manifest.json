@@ -67,7 +67,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-bangkok\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -88,7 +88,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-sapienza\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -109,7 +109,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-miami\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -130,7 +130,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -151,7 +151,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-summersuave\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -172,7 +172,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -195,7 +195,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -218,7 +218,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -239,7 +239,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -260,7 +260,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -281,7 +281,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -302,7 +302,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-raver\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -323,7 +323,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -394,7 +394,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -415,7 +415,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -436,7 +436,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -457,7 +457,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -480,7 +480,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -503,7 +503,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -526,7 +526,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -549,7 +549,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -572,7 +572,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -593,7 +593,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -616,7 +616,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -639,7 +639,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -660,7 +660,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"btd\") == Some(\"btd-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"btd\") == Some(\"btd-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -733,7 +733,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-bangkok\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-bangkok\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-bangkok\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -754,7 +754,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sapienza\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-sapienza\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-sapienza\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -775,7 +775,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-miami\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-miami\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-miami\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -796,7 +796,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-sanfortuna\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-sanfortuna\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -817,7 +817,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersuave\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-summersuave\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-summersuave\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -838,7 +838,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-summersightseeing\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-summersightseeing\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -861,7 +861,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-casualundercover\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-casualundercover\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-casualundercover\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -884,7 +884,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-midnightblack\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-midnightblack\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-midnightblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -905,7 +905,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-marrakesh\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-marrakesh\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-marrakesh\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -926,7 +926,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-tropicalsuit\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-tropicalsuit\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -947,7 +947,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-smartcasual\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-smartcasual\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-smartcasual\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -968,7 +968,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-raver\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-raver\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-raver\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -989,7 +989,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@1.0.0\", \"sha\") == Some(\"sha-luckyducky\")",
+								"condition": "mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"kq\") == Some(\"kq-luckyducky\") || mod_option(\"Jojje.KiraYoshikage@2.0.1\", \"sha\") == Some(\"sha-luckyducky\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
